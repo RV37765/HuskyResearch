@@ -2,7 +2,7 @@
 
 These four documents describe the Spring 2026 system: slam_toolbox mapping and localization, move_base
 navigation, and the first sessions on the real robot. They are kept for history. The current system
-(Fall 2026, LiDAR-only row following with no map) is documented in [the main docs](../../README.md).
+(Fall 2026, LiDAR-only row following with no map) is documented in [the main README](../../../README.md).
 
 Read them with these corrections in mind:
 
