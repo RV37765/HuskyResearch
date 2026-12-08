@@ -3,7 +3,7 @@
 A Clearpath Husky A200 with an upside-down Velodyne VLP-16 drives between two crop rows, stays centered and
 stops where the rows end, using the LiDAR alone: no map, no GNSS and no camera. It is the navigation base of
 the VIPR AgRobotics weeding robot (University of Georgia). Fall 2026 built and validated the navigation; a
-teammate is building the weeding arm, and the two are to be integrated next.
+teammate is building the weeding arm separately.
 
 ![How the Husky drives itself down a row](docs/diagrams/overview_beginner.png)
 
@@ -19,7 +19,8 @@ teammate is building the weeding arm, and the two are to be integrated next.
 | LiDAR dropout handling | Working | Robot stops; following again 1.4 s after data returns |
 | Gyro drift correction | Working, on by default | True offset from center 2.8 cm → 0.4 cm |
 | Field (crop row) configuration | Drafted and tested offline | Holds 98% of scans at 15 cm of plant-like scatter |
-| Field validation, headland turn, arm integration | Next | See [next steps](docs/09_known_issues_and_next_steps.md) |
+| Turn into the next row, arm interface | Not part of the current system | ROW_END stops the robot |
+| Tests in real crop rows | Not run yet | All hardware testing so far is indoors |
 
 All hardware testing so far is indoors, in hallways whose walls stand in for crop rows. The full write-up is
 the [Fall 2026 final report](docs/reports/Varghese_VIPR_Final_Report_Fall2026.pdf).
@@ -36,7 +37,7 @@ the [Fall 2026 final report](docs/reports/Varghese_VIPR_Final_Report_Fall2026.pd
 | 6 | [Offline development](docs/06_offline_development.md) | Setting up a computer, tests, bag replay, analysis tools, simulators |
 | 7 | [Configuration reference](docs/07_configuration.md) | Every parameter, hallway vs field, how to tune |
 | 8 | [Results and status](docs/08_results_and_status.md) | What has been measured, with the numbers |
-| 9 | [Known issues and next steps](docs/09_known_issues_and_next_steps.md) | Open problems, the roadmap, and a first-two-weeks plan |
+| 9 | [Known issues](docs/09_known_issues.md) | Current limitations, what they look like, and how to work with them |
 | 10 | [File map](docs/10_file_map.md) | Every folder and file: current, tool, or legacy |
 | 11 | [Data manifest](docs/11_data_manifest.md) | Every recorded run (rosbag) and what it is good for |
 

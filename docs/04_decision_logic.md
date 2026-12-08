@@ -62,8 +62,8 @@ stopped; restart the node to drive again. The turn into the next row is not buil
 
 **Known limitation:** the rule treats a simultaneous loss of both lines as a row end. Where both rows have a
 gap at the same place (a side hallway facing a doorway indoors; plants missing from both rows outdoors), the
-robot stops after 1.5 s of creeping (about 8 cm) instead of crossing the gap. It is a safe stop, and the fix
-is planned: see [Known issues](09_known_issues_and_next_steps.md).
+robot stops after 1.5 s of creeping (about 8 cm) instead of crossing the gap. It is a safe stop; see
+[Known issues](09_known_issues.md).
 
 ## 4.4 Steering (`row_follower_state.steering_command`)
 

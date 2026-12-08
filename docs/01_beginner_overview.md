@@ -71,7 +71,7 @@ both, the way a cyclist steers back to the middle of a lane while also straighte
 | ACQUIRE | Creeps forward slowly, looking for rows | Both rows found → FOLLOWING |
 | FOLLOWING | Drives at 0.2 m/s and steers | No row on either side → CREEPING |
 | CREEPING | Slows down and keeps looking | A row comes back → keep going; nothing for 1.5 s → ROW_END |
-| ROW_END | Stops | Stays stopped (turning into the next row is future work) |
+| ROW_END | Stops | Stays stopped (turning into the next row is not built) |
 
 A gap on **one** side (a missing plant, a doorway) is not a row end: the other row is still visible, so the
 robot keeps following. Only when **both** rows disappear for 1.5 seconds does it stop.

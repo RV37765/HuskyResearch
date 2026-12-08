@@ -125,7 +125,7 @@ Bags never go into git. Record what each one is in the [data manifest](11_data_m
 | Robot holds still for a few seconds at start | Normal: learning the gyro bias (up to 4 s). |
 | Stays in ACQUIRE | Needs both rows; start beside solid rows or walls on both sides. |
 | Stops mid-row with `OBSTACLE in path` | Something is in the box 0.3–1.5 m ahead; it releases ~1 s after the path clears. |
-| Stops where both sides open at once | Known limitation (coincident gaps); see [Known issues](09_known_issues_and_next_steps.md). |
+| Stops where both sides open at once | Known limitation (coincident gaps); see [Known issues](09_known_issues.md). |
 | Does not move after ROW_END | ROW_END is terminal; restart the node. |
 | Brief stops while driving | An accidental L1 touch overrides the node; check `/joy_teleop/cmd_vel` in the bag. |
 
