@@ -101,7 +101,7 @@ The robot's onboard x86 PC is the **ROS Master** — it runs `roscore` and all R
 Plug an Ethernet cable between your machine and the Husky. The robot's Ethernet IP is always `192.168.131.1` — hardcoded, never changes.
 ```bash
 ssh administrator@192.168.131.1
-# password: clearpath
+# password: ask the lab (not stored in this repository)
 ```
 
 **Option B — WiFi (wireless, dynamic IP):**
