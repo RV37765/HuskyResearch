@@ -5,8 +5,8 @@ row_line_fit.py -- explicit row-line model from raw 3D LiDAR points.
 WHY THIS EXISTS
 ---------------
 row_confidence.py asks "does this look like a row?" with a single smoothed
-number checked against a threshold. Ryan's literature research (2026-09-24;
-see claude/action_plan.md, "Architecture Update") found that this class of
+number checked against a threshold. Ryan's literature research (2026-09-24)
+found that this class of
 design -- threshold + dwell time -- is exactly what a real peer-reviewed
 LiDAR row-detection pipeline avoids (Liu, Yandun, Kantor 2024, "Towards
 Over-Canopy Autonomous Navigation," arXiv:2403.17774, verified against the
@@ -36,8 +36,8 @@ uses), it:
 A valid fit on both sides also produces an explicit line equation per row
 edge -- the ingredient needed to steer on true geometric cross-track/heading
 error against the row centerline (centerline_error()), instead of
-row_follower_v2.py's current L_avg - R_avg mean-distance proxy. See
-action_plan.md for why that's the bigger expected accuracy win.
+row_follower_v2.py's current L_avg - R_avg mean-distance proxy, which is
+the bigger expected accuracy win.
 
 STALENESS, NOT JUST WINDOW LENGTH
 ----------------------------------
@@ -120,8 +120,8 @@ DEFAULTS = {
     # Which clustering method splits the canopy slice into left/right.
     # "kmeans" forces every point into one of 2 clusters (including outliers).
     # "dbscan" can reject sparse/outlier points as noise before they ever
-    # reach a cluster -- literature comparison found it handles irregular
-    # field conditions better (see action_plan.md, 2026-09-27 entry). Not
+    # reach a cluster -- a literature comparison (2026-09-27) found it
+    # handles irregular field conditions better. Not
     # yet the default: k-means is what the 2026-09-24 offline validation
     # ran against.
     "cluster_mode": "kmeans",       # "kmeans" or "dbscan"
@@ -845,7 +845,7 @@ class RowLineFit:
           single visible row inward by row_half_width. Real fields often
           have one row sparser than the other -- row_confidence.py already
           tolerates this via one_side_penalty; this was a real gap here
-          before (see action_plan.md, 2026-09-27 entry). The returned dict
+          before (fixed 2026-09-27). The returned dict
           has "estimated": True so a caller can weight it differently (e.g.
           fine to keep using once already FOLLOWING, not trustworthy enough
           to enter FOLLOWING on).

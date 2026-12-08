@@ -16,7 +16,7 @@
 
 ### Discovery block — run these immediately after SSH, before anything else
 
-Paste all output back to Claude. Each command takes <5 seconds.
+Run these and keep the output for reference. Each command takes <5 seconds.
 
 ```bash
 # Who is this machine and what ROS version?

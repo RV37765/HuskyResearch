@@ -2,7 +2,7 @@
 # row_line_fit.yaml by row_follower_v3.launch (env:=field).
 #
 # DRAFT, 2026-11-04. Every value is reasoned from the literature and a synthetic
-# closed-loop field (claude/experiments/field_sim.py), not from field data -- there
+# closed-loop field (tools/analysis/field_sim.py), not from field data -- there
 # is none yet. In that sim, young, mid-season and mature canopy all stopped at
 # 19.5-19.8 m of a 20 m row, held |y| p95 under 2 cm and crossed a 1.5 m gap; the
 # hallway values drove into the row every time. Expect these to change after the

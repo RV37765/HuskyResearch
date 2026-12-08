@@ -30,7 +30,7 @@ correction while still driving at full FORWARD_SPEED the whole time. A peer
 running the same VLP-16 on similar row-crop hardware found that a plant gap
 and a genuine row end look identical for the first several scans -- the only
 way to tell them apart is to keep moving, slowly, and see whether the signal
-comes back. See claude/action_plan.md, Week 2 (updated 2026-09-18).
+comes back.
 
 TWO CONFIDENCE SIGNALS, TWO DIFFERENT JOBS:
   - rc.is_confident() -- the SMOOTHED value (mean over the last window_size

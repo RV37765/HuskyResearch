@@ -41,7 +41,7 @@ kmeans_restarts: 4       # random restarts; keep the lowest-inertia VALID candid
 
 # "kmeans" is what the 2026-09-24 offline validation (9/9, then 11/11 tests)
 # ran against. "dbscan" is a candidate refinement found via literature
-# research (2026-09-27, action_plan.md) -- offline-tested but not yet
+# research (2026-09-27) -- offline-tested but not yet
 # confirmed to be a clear improvement on real field data. Turn on for a test
 # with an override before flipping this default:
 #   rosrun husky_custom_sim row_line_fit_node.py _row_line_fit/cluster_mode:=dbscan

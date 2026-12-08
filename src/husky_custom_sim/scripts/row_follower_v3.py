@@ -9,9 +9,9 @@ row_follower_v2.py steers on L_avg - R_avg (row_confidence.py's PCA gate
 decides WHEN to trust it) and drives off /scan_fixed. This is the geometric
 successor: row_line_fit.py fits an explicit line through each row edge from
 raw 3D points, and centerline_error() gives a true cross-track + heading
-error against the fitted centerline instead of a mean-distance proxy. See
-claude/action_plan.md, "Architecture Update" (2026-09-24) for why this is
-expected to be the bigger accuracy win, not just a row-end-detection fix.
+error against the fitted centerline instead of a mean-distance proxy. That
+is expected to be the bigger accuracy win, not just a row-end-detection fix
+(design decision, 2026-09-24).
 
 WHY HALLWAY TESTING FIRST, EVEN THOUGH THE ALGORITHM TARGETS COTTON ROWS
 --------------------------------------------------------------------------

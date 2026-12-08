@@ -203,7 +203,7 @@ check("k-means: DOES get pulled toward the outlier (contrast, not a k-means bug)
 
 # --- 9. Compute-cost benchmark: closing a previously-flagged unknown -------
 # k-means (multiple restarts) + RANSAC (100 iterations) every scan at ~9.9Hz
-# was flagged in action_plan.md as an unexamined real-time cost risk. This
+# was flagged during design as an unexamined real-time cost risk. This
 # doesn't prove the ROS node will hit budget (message overhead, real point
 # counts, and the rest of the control loop aren't modeled here), but it's a
 # real number instead of a guess.

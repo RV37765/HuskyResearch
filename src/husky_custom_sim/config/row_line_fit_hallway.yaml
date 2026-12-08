@@ -5,7 +5,7 @@
 # field. Hallway testing validates the MECHANISM (does clustering split two
 # sides, does RANSAC fit, does the state machine transition); it does not
 # validate the NUMBERS for the field -- tuning them here and reusing them
-# outside is exactly the overfitting trap (action_plan.md, Row Detection Focus).
+# outside is exactly the overfitting trap.
 # Field values get their own overlay, row_line_fit_field.yaml, built in Stage 2
 # from reasoning + measurement.
 
