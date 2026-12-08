@@ -25,7 +25,24 @@ teammate is building the weeding arm separately.
 All hardware testing so far is indoors, in hallways whose walls stand in for crop rows. The full write-up is
 the [Fall 2026 final report](docs/reports/Varghese_VIPR_Final_Report_Fall2026.pdf).
 
-## Start here
+## Getting up to speed
+
+Work through the package in this order. Each step says what to read or do, and how to tell you have it.
+
+| Step | Read / do | You have it when |
+|---|---|---|
+| 1. The idea | [Beginner overview](docs/01_beginner_overview.md) and the diagram above | You can explain the six steps and the four states to someone else |
+| 2. The code runs | [Quick start without the robot](#quick-start-without-the-robot-about-30-minutes) | Both test suites pass on your computer (40/40 and 32/32) |
+| 3. Real data | Get the 2026-11-12 recordings (see the [data manifest](docs/11_data_manifest.md)), replay run B5 and read its report card | The report card shows ROW_END at about 5.5 m |
+| 4. How it works | [From laser pulse to motion](docs/03_from_laser_to_motion.md) and [Decision logic](docs/04_decision_logic.md), with B5's replay CSV open | You can point to the scans where the state changes, and say why |
+| 5. Where things are | [Technical architecture](docs/02_technical_architecture.md), [File map](docs/10_file_map.md) and [Configuration](docs/07_configuration.md); change one value with `replay_bag_log.py --override` | You can predict how a parameter change shows up in the report card |
+| 6. What is proven | [Results](docs/08_results_and_status.md), [Known issues](docs/09_known_issues.md) and the [final report](docs/reports/Varghese_VIPR_Final_Report_Fall2026.pdf) | You know which results are indoor-only and which limits are open |
+| 7. The robot | [Running the robot](docs/05_running_the_robot.md), first with an experienced operator | You have recorded, replayed and report-carded a hallway run |
+
+Keep [Offline development](docs/06_offline_development.md) and the [analysis tools](tools/analysis/README.md) at
+hand as references throughout.
+
+## All guides
 
 | # | Read | For |
 |---|---|---|
@@ -46,7 +63,7 @@ the [Fall 2026 final report](docs/reports/Varghese_VIPR_Final_Report_Fall2026.pd
 The detector, state machine and safety logic are plain Python + NumPy, so the tests run anywhere:
 
 ```bash
-git clone https://github.com/RV37765/HuskyResearch.git
+git clone https://github.com/RV37765/HuskyResearch.git      # or use the unzipped handoff folder
 cd HuskyResearch/src/husky_custom_sim/scripts
 python3 test_row_line_fit.py        # expect: 40/40 checks passed
 python3 test_row_follower_v3.py     # expect: 32/32 checks passed
